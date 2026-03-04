@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>JARVIS - AI Assistant</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <header>
+      <h1>🤖 JARVIS</h1>
+      <p class="subtitle">Your Personal AI Assistant</p>
+    </header>
+    
+    <main>
+      <!-- Status indicator -->
+      <div class="status">
+        <div class="status-dot connected"></div>
+        <span id="statusText">Ready</span>
+      </div>
+      
+      <!-- Response area -->
+      <div class="conversation">
+        <div id="messages" class="messages"></div>
+      </div>
+      
+      <!-- Input controls -->
+      <div class="controls">
+        <button id="micButton" class="btn btn-primary">
+          <span class="icon">🎙️</span>
+          <span class="text">Tap to speak</span>
+        </button>
+        
+        <div class="input-group">
+          <input 
+            type="text" 
+            id="textInput" 
+            placeholder="Or type your message..."
+            class="text-input"
+          >
+          <button id="sendButton" class="btn btn-secondary">Send</button>
+        </div>
+      </div>
+      
+      <!-- Debug info -->
+      <div class="debug">
+        <details>
+          <summary>Debug Info</summary>
+          <div id="debugInfo"></div>
+        </details>
+      </div>
+    </main>
+  </div>
+  
+  <script src="client.js"></script>
+</body>
+</html>
